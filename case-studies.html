@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consulting Service</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem;
+      background: linear-gradient(135deg, #e6f0ff, #fdfdfd);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    section {
+      margin-bottom: 3rem;
+      padding: 2rem;
+      border-radius: 10px;
+      background: linear-gradient(180deg, #ffffff, #f3f7fa);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    section h2 {
+      margin-top: 0;
+      color: #1b4b91;
+    }
+
+    .team-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .team-list li {
+      background: #fff;
+      border-radius: 8px;
+      padding: 1rem;
+      box-shadow: 0 1px 5px rgba(0,0,0,0.05);
+    }
+
+    .team-list li h3 {
+      margin: 0 0 0.2rem;
+      font-size: 1.2rem;
+      color: #004080;
+    }
+
+    .team-list li p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    @media (min-width: 700px) {
+      .team-list {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+      .team-list li {
+        flex: 1 1 calc(33% - 1rem);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Consulting Service</h1>
+    <p>Innovative solutions for business growth</p>
+  </header>
+
+  <main>
+    <section id="what-we-do">
+      <h2>What We Do</h2>
+      <p>We provide expert consulting services tailored to the specific needs of businesses across multiple industries. Our team specializes in strategy, digital transformation, and operational excellence, helping clients achieve sustainable success.</p>
+    </section>
+
+    <section id="our-team">
+      <h2>Our Team</h2>
+      <ul class="team-list">
+        <li>
+          <h3>Jane Doe</h3>
+          <p>Chief Strategy Officer – 15+ years in corporate consulting and digital innovation.</p>
+        </li>
+        <li>
+          <h3>John Smith</h3>
+          <p>Operations Expert – Specializes in lean management and process optimization.</p>
+        </li>
+        <li>
+          <h3>Aisha Khan</h3>
+          <p>Technology Consultant – Focus on data analysis, automation, and AI solutions.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="case-studies">
+      <h2>Case Studies</h2>
+      <p>We recently guided a leading retail brand through their digital transformation, resulting in a 30% increase in efficiency and a significant reduction in operational costs. Read our full case studies to see how we’ve helped clients achieve measurable success.</p>
+    </section>
+  </main>
+
+</body>
+</html>
